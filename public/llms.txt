@@ -1,0 +1,12 @@
+# joshuacox/devlogs
+
+> Daily AI-assisted systems-engineering devlogs split out from joshuacox.github.io so the main blog stays purely human-written.
+
+## Primary Sources
+- Repository: https://github.com/joshuacox/devlogs
+- Published posts: https://github.com/joshuacox/devlogs/tree/main/posts
+- Drafts: https://github.com/joshuacox/devlogs/tree/main/drafts
+
+## Related
+- Author blog (human-written): https://joshuacox.github.io/
+- Long-form deep dives: https://deepdives.tekromancy.com/
